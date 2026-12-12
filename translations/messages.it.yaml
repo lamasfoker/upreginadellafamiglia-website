@@ -20,6 +20,8 @@ app:
     location: 'Posizione'
     youtube: 'Youtube'
     facebook: 'Facebook'
+    instagram: 'Instagram'
+    whatsapp: 'WhatsApp'
     villages: 'Parrocchie'
     github: 'github'
     show_weekly_bulletin: 'Leggi il Bollettino'
